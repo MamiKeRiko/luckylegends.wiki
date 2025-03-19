@@ -1,4 +1,3 @@
-# Jokers
 **Lucky Legends: Vol. I** contains 15 new *Legendary* Jokers, listed below in order of appearance in the collection. All of these are based on either OCs or cameos from media I personally consume.
 
 *This page is a* ***work in progress*** *- please be patient!*
