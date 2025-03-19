@@ -5,7 +5,7 @@
 
 `This Joker gains x1 Mult if first hand of round is [Poker Hand]. Hand changes every Round.`
 
-![](https://ibb.co/bjHpbxYQ)
+![Dex](https://ibb.co/bjHpbxYQ)
 
 *'Comin' in hot!'*
 
@@ -13,7 +13,7 @@
 
 `Creates a Negative Perishable copy of another Joker when Boss Blind is selected.`
 
-![](https://ibb.co/90mMms9)
+![Ty](https://ibb.co/90mMms9)
 
 *'We stand together.'*
 
