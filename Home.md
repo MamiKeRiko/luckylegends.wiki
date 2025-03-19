@@ -2,4 +2,4 @@
 
 This is the main page for the **Lucky Legends Vol. I** Wiki. Here you will find detailed information for all the content this mod adds.
 
-Use the sidebar on the right to navigate the different sections.
+Use the Pages sidebar to navigate the different sections.
